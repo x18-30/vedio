@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1, STM Channel (Intigral)
+#EXTVLCOPT:dash-clearkey=4b7a662d7132679630f3a3f1862a859c:0651bc37e705349a2848278ae3ad7bf4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STM/wv-pr/manifest.mpd
